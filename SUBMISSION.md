@@ -2,7 +2,7 @@ Submission Header: Problem 4 - AI Voice Agent Safety & Invariant Verification
 Candidate Name: Sarah Thomas
 Institution & Roll Identifier: Vellore Institute of Technology (VIT), Bhopal | 23BSA10160
 GitHub Repository Link: https://github.com/THOMAS-SARAH/yubi-challenge-4
-Target Commit Hash: [PASTE_FINAL_COMMIT_SHA_AFTER_FIRST_PUSH]
+Target Commit Hash: 77618c2e73c73014262bce5bc068c28e7d7c29b2
 
 1. Problem Definition
 Autonomous AI voice agents handling institutional debt and lending workflows at a scale of 100,000 daily calls (~1.16 calls/sec average, ~15–20 calls/sec peak bursts) introduce severe regulatory and reputational hazards. Unlike text chatbots, voice transcripts suffer from real-time adversarial prompt injections, unscripted agent hallucinations (such as unauthorized loan fee waivers or guaranteed approvals), and accidental exposure of sensitive customer PII (PAN, Aadhaar, IFSC, card numbers). The engineering challenge is to continuously audit every call with zero false negatives on critical policy invariants while maintaining sub-millisecond verification latency and deterministic reproducibility.
